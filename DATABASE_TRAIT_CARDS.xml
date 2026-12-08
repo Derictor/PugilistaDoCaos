@@ -1,5 +1,5 @@
 <TRAIT_CARD_CARDS>
-  <TRAIT_CARD-PC_HELDEN_START UnlockCost="6" UseCost="3">
+  <TRAIT_CARD-PC_HELDEN_START UnlockCost="1" UseCost="3">
     <DescriptionInfo Name="DES_PC_PUGILISTA" Description="DES_PC_PUGILISTA_DES" IconName="PC_classe_punho" />
     <AddSubrace Value="SUBRACE-PC_HELDEN" />
     <DomainType Value="TAG-DOMAIN_TURMOIL" />
