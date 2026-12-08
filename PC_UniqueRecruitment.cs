@@ -11,11 +11,28 @@ namespace GameScript
         private const string RecruitedId = "TAG-PC_UNIQUE_RECRUITED";
 
         [ScriptAttribute(null)]
+        public static void FMO_PC_DiscoverResearch(NOAdventureStatus status, AdventureEventData data,
+            LogicModifier modifier, AdvNode node)
+        {
+            var game = GameInstance.Get();
+            var group = data.GetMainPlayerGroup();
+            var discovery = Globals.GetInstanceFromDB<Tag>("TAG-PC_TECH_DISCOVERED");
+            if (game == null || group == null || group.abstractGroup || discovery == null ||
+                group.ownerID != data.GetMainPlayerID())
+                return;
+
+            game.sharedAttributes.SetBaseTo(discovery, FInt.ONE);
+            foreach (var member in group.GetCharactersAsList())
+                if (member != null)
+                    member.attributes.SetBaseTo(discovery, FInt.ONE);
+        }
+
+        [ScriptAttribute(null)]
         public static bool FRA_PC_UniqueRecruitment(AdventureEventData data, LogicResultAction action, AdvNode node)
         {
             var game = GameInstance.Get();
             return IsAvailable(game) &&
-                (game.GetPlayers().Count <= 1 || Random.Range(0, 100) < 20);
+                Random.Range(0, 100) < 25;
         }
 
         [ScriptAttribute(null)]

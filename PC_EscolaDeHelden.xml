@@ -4,7 +4,7 @@
       <logic>
         <FilterBlock>
           <LogicResultAction>
-            <scriptCallWithTag scriptName="FRA_TurnAboveOrEqualValue" parameter="5" />
+            <scriptCallWithTag scriptName="FRA_TurnAboveOrEqualValue" parameter="15" />
           </LogicResultAction>
           <LogicResultAction>
             <scriptCallWithTag scriptName="FRA_PC_UniqueRecruitment" />
@@ -14,6 +14,13 @@
       <outputs ownerID="1" targetID="2" fromX="365" fromY="-580" />
     </nodes>
     <nodes xsi:type="NodeAdventure" ID="2" positionX="500" positionY="-30" width="350" height="660">
+      <logic>
+        <ModifierBlock>
+          <LogicModifiers>
+            <scriptCallWithTag scriptName="FMO_PC_DiscoverResearch" />
+          </LogicModifiers>
+        </ModifierBlock>
+      </logic>
       <outputs ownerID="2" targetID="3" fromX="825" fromY="-580" name="Ajudar no resgate e convidar Helden." />
       <outputs ownerID="2" targetID="4" fromX="825" fromY="-660" name="Seguir viagem." />O celeiro range. Debaixo de uma viga, Helden segura a passagem enquanto os viajantes procuram uma saída.
 

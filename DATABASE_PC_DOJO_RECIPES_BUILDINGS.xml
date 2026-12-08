@@ -1,0 +1,19 @@
+<RECEIPTS_BUILDING>
+  <BUILD_REC-PC_DOJO Durability="40">
+    <RecipeBase ResearchCost="3" ResChildForbid="FALSE">
+      <DescriptionInfo Name="Dojo do Caos" Description="Treino e recuperação dão mais vida física máxima aos moradores." IconName="BuildingSchoolWood" />
+      <CountedTag Tag="TAG-PC_DOJO" Amount="1.0" />
+      <MaterialRow>
+        <Material ResourceCount="45">
+          <Resource Value="RES-WOOD" />
+        </Material>
+      </MaterialRow>
+      <MaterialRow>
+        <Material ResourceCount="25">
+          <Resource Value="RES-LEATHER" />
+        </Material>
+      </MaterialRow>
+    </RecipeBase>
+    <Skills Value="SKILL_PACK-PC_DOJO" />
+  </BUILD_REC-PC_DOJO>
+</RECEIPTS_BUILDING>

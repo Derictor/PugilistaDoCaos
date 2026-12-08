@@ -1,0 +1,9 @@
+<SKILLS_PACKS>
+  <SKILL_PACK-PC_DOJO>
+    <RarityRange MinimumCount="0" MaximumCount="0" />
+    <GuarantedSkill Value="SKILL-PC_DOJO" />
+    <SkillGroupFilters>
+      <SkillGroupSingleFilter Name="PC_DOJO" Requirement="NecessaryType" />
+    </SkillGroupFilters>
+  </SKILL_PACK-PC_DOJO>
+</SKILLS_PACKS>

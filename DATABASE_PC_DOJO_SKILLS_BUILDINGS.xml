@@ -1,0 +1,9 @@
+<SKILLS_BUILDINGS>
+  <SKILL-PC_DOJO Rarity="0">
+    <DescriptionInfo Name="Dojo do Caos" Description="Treino e recuperação dão mais vida física máxima aos moradores." IconName="BuildingSchoolWood" />
+    <BaseEssence Amount="45" Tag="TAG-ESSENCE_GRAY" />
+    <SkillSubskill Value="SUBSKILL-BUILDING_ADD_WEAK_MAX_HEALTH_P" />
+    <SkillGroupFilter Value="Building" />
+    <SkillGroupFilter Value="PC_DOJO" />
+  </SKILL-PC_DOJO>
+</SKILLS_BUILDINGS>

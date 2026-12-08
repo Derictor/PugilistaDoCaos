@@ -62,4 +62,7 @@
   <TAG-PC_UNIQUE_RECRUITED Visible="FALSE" UseCount="TRUE">
     <TagType Value="WorldType" />
   </TAG-PC_UNIQUE_RECRUITED>
+  <TAG-PC_TECH_DISCOVERED Visible="FALSE" UseCount="TRUE">
+    <TagType Value="CharacterType" />
+  </TAG-PC_TECH_DISCOVERED>
 </TAGS_QUEST>

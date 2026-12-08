@@ -6,6 +6,12 @@
   <IMAGE Name="PC_classe_punho" Path="PC_classe_punho.png" MemoryStorage="true" TagMode="false" EventImage="false" />
   <IMAGE Name="PC_golpe_de_encontro" Path="PC_golpe_de_encontro.png" MemoryStorage="true" TagMode="false" EventImage="false" />
   <IMAGE Name="PC_animo_inabalavel" Path="PC_animo_inabalavel.png" MemoryStorage="true" TagMode="false" EventImage="false" />
+  <DB>DATABASE_PC_DOJO_RECIPES_BUILDINGS.xml</DB>
+  <DB>DATABASE_PC_DOJO_RECIPES_RITUALS.xml</DB>
+  <DB>DATABASE_PC_DOJO_SKILLS_BUILDINGS.xml</DB>
+  <DB>DATABASE_PC_DOJO_SKILLS_PACKS.xml</DB>
+  <DB>DATABASE_PC_DOJO_TAGS.xml</DB>
+  <DB>DATABASE_PC_DOJO_TECH_BUILDING_RITUALS.xml</DB>
   <DB>DATABASE_SUBRACE.xml</DB>
   <DB>DATABASE_DES_NAMES.xml</DB>
   <DB>DATABASE_SKILLS_PACKS.xml</DB>
@@ -37,4 +43,10 @@
   <STORY_MODULE>PC_EscolaDeHelden.xml</STORY_MODULE>
   <TAG>Characters</TAG>
   <SCRIPT>PC_UniqueRecruitment.cs</SCRIPT>
+Helden Yulden volta à estrada com as mãos enfaixadas e a guarda alta.
+
+O QUE O MOD ADICIONA
+- Helden como personagem recrutável em O Peso da Volta.
+- Um encontro de treinamento em A Primeira Guarda.
+- Duas técnicas da classe: Golpe de Encontro e Ânimo Inabalável.
 </ModInfo>

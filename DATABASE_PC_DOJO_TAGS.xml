@@ -1,0 +1,7 @@
+<TAGS>
+  <TAG-PC_DOJO Visible="TRUE">
+    <DescriptionInfo Name="Dojo do Caos" Description="Treino e recuperação dão mais vida física máxima aos moradores." IconName="BuildingSchoolWood" />
+    <TagType Value="ItemType" />
+    <Parent Value="TAG-BUILDING" />
+  </TAG-PC_DOJO>
+</TAGS>

@@ -1,0 +1,19 @@
+<RECIPTS_RITUALS>
+  <RITUAL_REC-PC_DOJO UseCount="-1" WorkCost="300">
+    <Script ScriptName="Rit_BlessPhisical" />
+    <RecipeBase ResearchCost="1" ResChildForbid="FALSE">
+      <DescriptionInfo Name="Treino da Guarda" Description="Concede a bênção física do jogo ao grupo." IconName="RitualPhysicalBless" />
+      <CountedTag Tag="TAG-BUILDING_RITUAL" Amount="1.0" />
+      <MaterialRow>
+        <Material ResourceCount="16">
+          <Resource Value="RES-HERBS" />
+        </Material>
+      </MaterialRow>
+      <MaterialRow>
+        <Material ResourceCount="24">
+          <Resource Value="RES-MEAT" />
+        </Material>
+      </MaterialRow>
+    </RecipeBase>
+  </RITUAL_REC-PC_DOJO>
+</RECIPTS_RITUALS>

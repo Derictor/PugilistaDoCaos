@@ -34,5 +34,7 @@
     <Entry Key="DES_PC_ITEM_REFORCADO_DES" Val="Aumenta a proteção em desafios." />
     <Entry Key="DES_PC_ITEM_ARNES" Val="Arnês de Travessia" />
     <Entry Key="DES_PC_ITEM_ARNES_DES" Val="Aumenta a capacidade de carga." />
+    <Entry Key="DES_PC_FAIXAS_RESEARCH" Val="Faixas de Mão" />
+    <Entry Key="DES_PC_FAIXAS_RESEARCH_DES" Val="Ataque físico rápido." />
   </LOC_LIBRARY-DES_PC_ENGLISH>
 </DATABASE_DES_LOCALIZATION-NO_HSH>

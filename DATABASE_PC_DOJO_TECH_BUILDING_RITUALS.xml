@@ -1,0 +1,16 @@
+<BUILDINGS_TECH>
+  <BUILDING_TECH-PC_DOJO UpgradeCost="3">
+    <DescriptionInfo Name="Dojo do Caos" Description="Treino e recuperação dão mais vida física máxima aos moradores." IconName="BuildingSchoolWood" />
+    <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
+      <BuildingRecipe Value="BUILD_REC-PC_DOJO" />
+    </UnlockRecipe>
+    <ParentBuildingTech Value="BUILDING_TECH-SCHOOL" />
+  </BUILDING_TECH-PC_DOJO>
+  <BUILDING_TECH-PC_DOJO_RITO UpgradeCost="1">
+    <DescriptionInfo Name="Treino da Guarda" Description="Concede a bênção física do jogo ao grupo." IconName="RitualPhysicalBless" />
+    <UnlockRecipe UnlockPrimeRes="1" UnlockSecRes="1">
+      <RitualRecipe Value="RITUAL_REC-PC_DOJO" />
+    </UnlockRecipe>
+    <ParentBuildingTech Value="BUILDING_TECH-PC_DOJO" />
+  </BUILDING_TECH-PC_DOJO_RITO>
+</BUILDINGS_TECH>
