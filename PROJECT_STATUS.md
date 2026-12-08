@@ -18,3 +18,12 @@ Testar apresentação corporal de Helden e outros pugilistas no mapa, revisar es
 - Alterações de mapa 3D = repouso, movimento e reações; habilidades/som de combate = interface de cartas.
 - Publicar mudanças em branches experimentais primeiro, nunca afirmar integração in-game sem teste real.
 - Encerrar Thea 2 após os testes, deixando o executável fechado.
+
+
+## Balanceamento dos eventos e cartas iniciais — 2026-12-08
+### ANTES
+Helden não tinha carta inicial registrada em info.txt; recrutamento por evento com 25% desde turno 15.
+### AGORA (candidato)
+Primeira carta TRAIT_CARD-PC_HELDEN_START (UnlockCost=6, UseCost=3, domínio Turbulência), vinculada ao subrace PC_HELDEN e arte existente PC_classe_punho. Evento aleatório com 16%, turno 15 preservado.
+### DEPOIS
+Conferir cartão/ícone/custo nos deuses Zorya, Svarog, Triglav e Mokosh; testar recrutamento em campanha descartável.
