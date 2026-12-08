@@ -27,3 +27,8 @@ Helden não tinha carta inicial registrada em info.txt; recrutamento por evento 
 Primeira carta TRAIT_CARD-PC_HELDEN_START (UnlockCost=6, UseCost=3, domínio Turbulência), vinculada ao subrace PC_HELDEN e arte existente PC_classe_punho. Evento aleatório com 16%, turno 15 preservado.
 ### DEPOIS
 Conferir cartão/ícone/custo nos deuses Zorya, Svarog, Triglav e Mokosh; testar recrutamento em campanha descartável.
+
+
+### Ajuste do custo de desbloqueio (conferência visual)
+- God Points observados no perfil: 2. Helden passa a UnlockCost 1 e UseCost 3, domínio Turbulência. Chance de recrutamento 16%, a partir do turno 15.
+- Teste da carta por Zorya ainda pendente.
